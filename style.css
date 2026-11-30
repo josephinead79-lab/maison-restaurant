@@ -1,0 +1,1816 @@
+
+/* =====================================
+   MAISON RESTAURANT
+   PREMIUM WEBSITE STYLES
+===================================== */
+
+
+/* 1. COLOUR VARIABLES */
+
+:root {
+    --dark: #171816;
+    --dark-soft: #292A26;
+    --cream: #F4EBDD;
+    --gold: #B89558;
+    --white: #FFFFFF;
+    --muted: #B9B2A7;
+
+    --heading-font: "Cormorant Garamond", serif;
+    --body-font: "Lato", sans-serif;
+
+    --section-padding: 100px 8%;
+    --transition: 0.3s ease;
+}
+
+
+/* 2. RESET AND GENERAL STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    background-color: var(--dark);
+    color: var(--cream);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+
+/* 3. TYPOGRAPHY */
+
+h1,
+h2,
+h3,
+.logo,
+.footer-logo {
+    font-family: var(--heading-font);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: clamp(3rem, 6vw, 5.8rem);
+}
+
+h2 {
+    font-size: clamp(2.3rem, 4vw, 3.8rem);
+}
+
+h3 {
+    font-size: 1.8rem;
+}
+
+p {
+    font-size: 1rem;
+}
+
+.section-label,
+.hero-label {
+    color: var(--gold);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+
+/* 4. HEADER AND NAVIGATION */
+
+.site-header {
+    width: 100%;
+    background-color: var(--dark);
+    position: relative;
+    z-index: 100;
+}
+
+.navbar {
+    min-height: 90px;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo,
+.footer-logo {
+    font-size: 2rem;
+    letter-spacing: 3px;
+    white-space: nowrap;
+}
+
+.logo span,
+.footer-logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    font-size: 0.78rem;
+    letter-spacing: 1px;
+    color: var(--cream);
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-button {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 12px 22px;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: var(--transition);
+    white-space: nowrap;
+}
+
+.nav-button:hover {
+    background-color: var(--gold);
+    color: var(--dark);
+}
+
+
+/* 5. BUTTONS AND LINKS */
+
+.primary-button {
+    display: inline-block;
+    background-color: var(--gold);
+    color: var(--dark);
+    padding: 15px 30px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border: 1px solid var(--gold);
+    transition: var(--transition);
+}
+
+.primary-button:hover {
+    background-color: transparent;
+    color: var(--gold);
+}
+
+.primary-button:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 4px;
+}
+.text-link {
+    display: inline-block;
+    color: var(--gold);
+    font-weight: 700;
+    margin-top: 24px;
+    transition: var(--transition);
+}
+
+.text-link:hover {
+    color: var(--cream);
+}
+
+
+/* 6. HERO SECTION */
+
+.hero {
+    min-height: 680px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 100px 8%;
+    overflow: hidden;
+    background-color: var(--dark);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(23, 24, 22, 0.94) 0%,
+        rgba(23, 24, 22, 0.72) 48%,
+        rgba(23, 24, 22, 0.20) 100%
+    );
+    z-index: 1;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.hero h1 {
+    max-width: 680px;
+    margin-bottom: 24px;
+}
+
+.hero-description {
+    color: var(--muted);
+    max-width: 520px;
+    margin-bottom: 32px;
+    font-size: 1.05rem;
+}
+
+
+/* 7. INTRODUCTION SECTION */
+
+.introduction {
+    background-color: var(--cream);
+    color: var(--dark);
+    text-align: center;
+    padding: var(--section-padding);
+}
+
+.introduction h2 {
+    max-width: 750px;
+    margin: 0 auto 24px;
+}
+
+.introduction > p:not(.section-label) {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #665F55;
+}
+
+.introduction .text-link {
+    color: #88672F;
+}
+
+
+/* 8. DINING EXPERIENCE SECTION */
+
+.experience {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+    padding: var(--section-padding);
+}
+
+.experience-image img {
+    height: 520px;
+    object-fit: cover;
+}
+
+.experience-content p:not(.section-label) {
+    color: var(--muted);
+    margin-top: 22px;
+    max-width: 500px;
+}
+
+
+/* 9. SIGNATURE DISHES SECTION */
+
+.signature-menu {
+    background-color: var(--cream);
+    color: var(--dark);
+    padding: var(--section-padding);
+    text-align: center;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.section-heading > p:not(.section-label) {
+    color: #665F55;
+    margin-top: 18px;
+}
+
+.dish-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    text-align: left;
+    margin-bottom: 45px;
+}
+
+.dish-card {
+    background-color: var(--white);
+    overflow: hidden;
+    transition: transform var(--transition);
+}
+
+.dish-card:hover {
+    transform: translateY(-7px);
+}
+
+.dish-card img {
+    height: 280px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.dish-card:hover img {
+    transform: scale(1.04);
+}
+
+.dish-info {
+    padding: 25px;
+}
+
+.dish-info h3 {
+    margin-bottom: 10px;
+}
+
+.dish-info p {
+    color: #665F55;
+    font-size: 0.95rem;
+}
+
+
+/* 10. RESERVATION SECTION */
+
+.reservation-section {
+    text-align: center;
+    padding: 110px 8%;
+    background:
+        linear-gradient(
+            rgba(23, 24, 22, 0.86),
+            rgba(23, 24, 22, 0.86)
+        ),
+        url("images/gallery-evening.webp") center/cover no-repeat;
+}
+
+.reservation-section h2 {
+    max-width: 750px;
+    margin: 0 auto 20px;
+}
+
+.reservation-section > p:not(.section-label) {
+    color: var(--muted);
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+
+/* 11. FOOTER */
+
+.site-footer {
+    background-color: #10110F;
+    text-align: center;
+    padding: 65px 8% 30px;
+}
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.site-footer > p {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 18px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin: 30px 0;
+}
+
+.footer-links a {
+    font-size: 0.85rem;
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.site-footer .copyright {
+    border-top: 1px solid #34342F;
+    padding-top: 25px;
+    margin-top: 30px;
+    font-size: 0.8rem;
+}
+
+.site-footer .demo-note {
+    font-size: 0.75rem;
+    color: #8E887D;
+}
+
+
+/* 12. TABLET RESPONSIVENESS */
+
+@media (max-width: 1024px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .experience {
+        gap: 35px;
+    }
+
+    .dish-card img {
+        height: 230px;
+    }
+}
+
+
+/* 13. MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    :root {
+        --section-padding: 75px 6%;
+    }
+
+    .navbar {
+        padding: 22px 6%;
+        gap: 20px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links {
+        width: 100%;
+        gap: 12px 20px;
+    }
+
+    .nav-links a {
+        font-size: 0.72rem;
+    }
+
+    .nav-button {
+        padding: 10px 18px;
+    }
+
+    .hero {
+        min-height: 600px;
+        padding: 90px 6%;
+    }
+
+    .hero::before {
+        background: linear-gradient(
+            90deg,
+            rgba(23, 24, 22, 0.88),
+            rgba(23, 24, 22, 0.55)
+        );
+    }
+
+    .hero h1 {
+        font-size: clamp(2.8rem, 11vw, 4.5rem);
+    }
+
+    .experience {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .experience-image img {
+        height: 380px;
+    }
+
+    .dish-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .dish-card img {
+        height: 300px;
+    }
+
+    .reservation-section {
+        padding: 85px 6%;
+    }
+
+    .footer-links {
+        gap: 18px;
+    }
+}
+
+
+/* 14. SMALL PHONE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 10px 14px;
+    }
+
+    .nav-links a {
+        font-size: 0.68rem;
+    }
+
+    .hero {
+        min-height: 560px;
+    }
+
+    .hero-label,
+    .section-label {
+        letter-spacing: 2px;
+        font-size: 0.68rem;
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+    }
+
+    .experience-image img {
+        height: 300px;
+    }
+
+    .dish-card img {
+        height: 250px;
+    }
+
+    .primary-button {
+        padding: 13px 22px;
+        font-size: 0.72rem;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}
+
+
+/* =====================================
+   MAISON RESTAURANT
+   ABOUT PAGE STYLES
+===================================== */
+
+
+/* 1. ABOUT HERO */
+
+.about-hero {
+    min-height: 580px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 100px 8%;
+    overflow: hidden;
+}
+
+.about-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(23, 24, 22, 0.92),
+        rgba(23, 24, 22, 0.65),
+        rgba(23, 24, 22, 0.25)
+    );
+    z-index: 1;
+}
+
+.about-hero > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+}
+
+.about-hero h1 {
+    margin-bottom: 22px;
+}
+
+.about-hero-content > p:last-child {
+    color: var(--muted);
+    max-width: 520px;
+    font-size: 1.05rem;
+}
+
+
+/* 2. OUR STORY */
+
+.about-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+    padding: var(--section-padding);
+    background-color: var(--cream);
+    color: var(--dark);
+}
+
+.about-story-image {
+    overflow: hidden;
+}
+
+.about-story-image img {
+    height: 520px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.about-story-image:hover img {
+    transform: scale(1.04);
+}
+
+.about-story-content h2 {
+    margin-bottom: 25px;
+}
+
+.about-story-content p:not(.section-label) {
+    color: #665F55;
+    margin-bottom: 18px;
+    line-height: 1.9;
+}
+
+
+/* 3. OUR PHILOSOPHY */
+
+.our-philosophy {
+    padding: var(--section-padding);
+    text-align: center;
+    background-color: var(--dark-soft);
+}
+
+.philosophy-content {
+    max-width: 750px;
+    margin: 0 auto 65px;
+}
+
+.philosophy-content h2 {
+    margin-bottom: 20px;
+}
+
+.philosophy-content > p:last-child {
+    color: var(--muted);
+}
+
+.philosophy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.philosophy-card {
+    padding: 45px 28px;
+    border: 1px solid rgba(184, 149, 88, 0.3);
+    transition: var(--transition);
+}
+
+.philosophy-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-6px);
+}
+
+.philosophy-card span {
+    display: inline-block;
+    color: var(--gold);
+    font-family: var(--heading-font);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.philosophy-card h3 {
+    margin-bottom: 15px;
+}
+
+.philosophy-card p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+
+/* 4. MAISON PROMISE */
+
+.maison-promise {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+    padding: var(--section-padding);
+}
+
+.promise-image {
+    overflow: hidden;
+}
+
+.promise-image img {
+    height: 480px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.promise-image:hover img {
+    transform: scale(1.04);
+}
+
+.promise-content h2 {
+    margin-bottom: 22px;
+}
+
+.promise-content > p:not(.section-label) {
+    color: var(--muted);
+    margin-bottom: 30px;
+    line-height: 1.9;
+}
+
+
+/* 5. ABOUT CALL TO ACTION */
+
+.about-cta {
+    text-align: center;
+    padding: 110px 8%;
+    background-color: var(--cream);
+    color: var(--dark);
+}
+
+.about-cta h2 {
+    max-width: 750px;
+    margin: 0 auto 20px;
+}
+
+.about-cta > p:not(.section-label) {
+    color: #665F55;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.about-cta .section-label {
+    color: #88672F;
+}
+
+
+/* 6. TABLET RESPONSIVENESS */
+
+@media (max-width: 1024px) {
+
+    .about-story,
+    .maison-promise {
+        gap: 40px;
+    }
+
+    .about-story-image img {
+        height: 450px;
+    }
+
+    .philosophy-grid {
+        gap: 15px;
+    }
+
+    .philosophy-card {
+        padding: 35px 20px;
+    }
+}
+
+
+/* 7. MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        min-height: 530px;
+        padding: 85px 6%;
+    }
+
+    .about-hero::before {
+        background: linear-gradient(
+            90deg,
+            rgba(23, 24, 22, 0.90),
+            rgba(23, 24, 22, 0.55)
+        );
+    }
+
+    .about-story,
+    .maison-promise {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-story-image img,
+    .promise-image img {
+        height: 350px;
+    }
+
+    .philosophy-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .philosophy-card {
+        padding: 35px 25px;
+    }
+
+    .about-cta {
+        padding: 80px 6%;
+    }
+
+}
+
+
+/* 8. SMALL PHONE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    .about-hero {
+        min-height: 480px;
+    }
+
+    .about-story-image img,
+    .promise-image img {
+        height: 280px;
+    }
+
+    .philosophy-content {
+        margin-bottom: 40px;
+    }
+
+    .philosophy-card h3 {
+        font-size: 1.6rem;
+    }
+
+}
+
+
+/* =====================================
+   MAISON RESTAURANT
+   PREMIUM MENU PAGE
+===================================== */
+
+
+/* 1. MENU HERO */
+
+.menu-hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    padding: 100px 8%;
+    position: relative;
+    overflow: hidden;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(23, 24, 22, 0.94),
+            rgba(23, 24, 22, 0.70),
+            rgba(23, 24, 22, 0.30)
+        ),
+        url("images/gallery-food-closeup.webp");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.menu-hero-content {
+    max-width: 750px;
+    position: relative;
+    z-index: 1;
+}
+
+.menu-hero h1 {
+    margin-bottom: 22px;
+    max-width: 700px;
+}
+
+.menu-hero-content > p:last-child {
+    max-width: 570px;
+    color: var(--muted, #D0CCC4);
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+
+/* 2. MENU INTRODUCTION */
+
+.menu-introduction {
+    padding: 100px 8%;
+    text-align: center;
+    background-color: var(--cream, #F4EBDD);
+    color: var(--dark, #171816);
+}
+
+.menu-introduction h2 {
+    margin-bottom: 18px;
+}
+
+.menu-introduction > p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #665F55;
+    line-height: 1.9;
+}
+
+
+/* 3. MENU CATEGORY SECTIONS */
+
+.menu-category {
+    padding: 100px 8%;
+    background-color: var(--dark, #171816);
+    color: var(--white, #FFFFFF);
+}
+
+.menu-category-light {
+    background-color: var(--cream, #F4EBDD);
+    color: var(--dark, #171816);
+}
+
+.menu-category-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.menu-category-heading h2 {
+    margin-bottom: 15px;
+}
+
+.menu-category-heading > p:last-child {
+    color: var(--muted, #D0CCC4);
+    line-height: 1.8;
+}
+
+.menu-category-light .menu-category-heading > p:last-child {
+    color: #665F55;
+}
+
+
+/* 4. MENU ITEM GRID */
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.menu-item {
+    min-width: 0;
+    overflow: hidden;
+    background-color: #22231F;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.menu-category-light .menu-item {
+    background-color: #FFFFFF;
+}
+
+.menu-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.18);
+}
+
+
+/* 5. FOOD PHOTOGRAPHS */
+
+.menu-item-image {
+    width: 100%;
+    height: 290px;
+    overflow: hidden;
+}
+
+.menu-item-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.menu-item:hover .menu-item-image img {
+    transform: scale(1.05);
+}
+
+
+/* 6. FOOD DESCRIPTIONS */
+
+.menu-item-details {
+    padding: 28px 30px 32px;
+}
+
+.menu-item-details h3 {
+    color: var(--gold, #B89558);
+    margin-bottom: 12px;
+    font-size: 1.8rem;
+}
+
+.menu-category-light .menu-item-details h3 {
+    color: #88672F;
+}
+
+.menu-item-details p {
+    color: var(--muted, #D0CCC4);
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+
+.menu-category-light .menu-item-details p {
+    color: #665F55;
+}
+
+
+/* 7. MENU CALL TO ACTION */
+
+.menu-cta {
+    padding: 110px 8%;
+    text-align: center;
+    background-color: var(--cream, #F4EBDD);
+    color: var(--dark, #171816);
+}
+
+.menu-cta h2 {
+    max-width: 800px;
+    margin: 0 auto 20px;
+}
+
+.menu-cta > p:not(.section-label) {
+    color: #665F55;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+}
+
+
+/* 8. TABLET RESPONSIVENESS */
+
+@media (max-width: 1024px) {
+
+    .menu-hero {
+        min-height: 520px;
+    }
+
+    .menu-category,
+    .menu-introduction {
+        padding: 80px 6%;
+    }
+
+    .menu-items {
+        gap: 25px;
+    }
+
+    .menu-item-image {
+        height: 250px;
+    }
+
+}
+
+
+/* 9. MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .menu-hero {
+        min-height: 500px;
+        padding: 80px 6%;
+        background-position: center;
+    }
+
+    .menu-introduction,
+    .menu-category,
+    .menu-cta {
+        padding: 75px 6%;
+    }
+
+    .menu-items {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .menu-item-image {
+        height: 280px;
+    }
+
+    .menu-category-heading {
+        margin-bottom: 40px;
+    }
+
+}
+
+
+/* 10. SMALL PHONE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    .menu-hero {
+        min-height: 450px;
+    }
+
+    .menu-item-image {
+        height: 230px;
+    }
+
+    .menu-item-details {
+        padding: 23px 22px 26px;
+    }
+
+    .menu-item-details h3 {
+        font-size: 1.6rem;
+    }
+
+}
+
+
+
+
+/* =================================
+   MAISON GALLERY PAGE
+================================= */
+
+/* GALLERY HERO */
+
+.gallery-hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 100px 8%;
+
+    background:
+        linear-gradient(
+            rgba(23, 24, 22, 0.45),
+            rgba(23, 24, 22, 0.82)
+        ),
+        url("images/gallery-dining-room.webp");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.gallery-hero-content {
+    max-width: 750px;
+}
+
+.gallery-hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(3.5rem, 7vw, 6rem);
+    font-weight: 500;
+    line-height: 1;
+    color: var(--cream);
+    margin-bottom: 25px;
+}
+
+.gallery-hero h1 span {
+    display: block;
+    color: var(--gold);
+    font-style: italic;
+}
+
+.gallery-hero-content > p:not(.section-label) {
+    max-width: 520px;
+    color: var(--cream);
+    font-size: 1.05rem;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+
+/* GALLERY INTRODUCTION */
+
+.gallery-introduction {
+    background: var(--cream);
+    color: var(--dark);
+    text-align: center;
+    padding: 100px 8%;
+}
+
+.gallery-introduction h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(2.4rem, 4vw, 3.5rem);
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.gallery-introduction > p:last-child {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #625E56;
+    line-height: 1.9;
+}
+
+
+/* GALLERY SECTION */
+
+.gallery-section {
+    background: var(--dark);
+    padding: 100px 8%;
+}
+
+.gallery-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.gallery-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-weight: 500;
+    color: var(--cream);
+}
+
+
+/* GALLERY GRID */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 260px;
+    gap: 20px;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    background: var(--dark-soft);
+    min-width: 0;
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+/* SUBTLE IMAGE ZOOM */
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+/* DARK OVERLAY BEHIND CAPTIONS */
+
+.gallery-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.75),
+        transparent 55%
+    );
+
+    pointer-events: none;
+}
+
+/* IMAGE CAPTIONS */
+
+.gallery-item figcaption {
+    position: absolute;
+    left: 22px;
+    bottom: 22px;
+    z-index: 1;
+
+    color: var(--cream);
+    font-family: var(--heading-font);
+    font-size: 1.45rem;
+    font-weight: 500;
+}
+
+/* TALL FEATURE IMAGES */
+
+.gallery-tall {
+    grid-row: span 2;
+}
+
+
+/* GALLERY CALL TO ACTION */
+
+.gallery-cta {
+    background: var(--cream);
+    color: var(--dark);
+    text-align: center;
+    padding: 110px 8%;
+}
+
+.gallery-cta h2 {
+    max-width: 750px;
+    margin: 0 auto 20px;
+
+    font-family: var(--heading-font);
+    font-size: clamp(2.5rem, 4vw, 3.7rem);
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+.gallery-cta > p:not(.section-label) {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.9;
+    color: #625E56;
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 1024px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 240px;
+    }
+
+    .gallery-hero {
+        min-height: 520px;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .gallery-hero {
+        min-height: 480px;
+        padding: 80px 6%;
+    }
+
+    .gallery-introduction {
+        padding: 75px 6%;
+    }
+
+    .gallery-section {
+        padding: 75px 6%;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 210px;
+        gap: 12px;
+    }
+
+    .gallery-item figcaption {
+        left: 12px;
+        bottom: 15px;
+        font-size: 1.15rem;
+    }
+
+    .gallery-cta {
+        padding: 80px 6%;
+    }
+
+}
+
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+    .gallery-hero {
+        min-height: 440px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 280px;
+    }
+
+    .gallery-tall {
+        grid-row: span 1;
+    }
+
+    .gallery-item figcaption {
+        font-size: 1.3rem;
+    }
+
+}
+
+
+/* =====================================
+   MAISON CONTACT PAGE
+===================================== */
+
+
+/* CONTACT HERO */
+
+.contact-hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 100px 8%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(23, 24, 22, 0.92),
+            rgba(23, 24, 22, 0.35)
+        ),
+        url("images/gallery-evening.webp");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.contact-hero-content {
+    max-width: 720px;
+}
+
+.contact-hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(3.5rem, 7vw, 6rem);
+    font-weight: 500;
+    line-height: 1.05;
+    color: var(--cream);
+    margin-bottom: 25px;
+}
+
+.contact-hero h1 span {
+    display: block;
+    color: var(--gold);
+    font-style: italic;
+}
+
+.contact-hero-content > p:not(.section-label) {
+    max-width: 520px;
+    color: var(--cream);
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+
+/* CONTACT INTRODUCTION */
+
+.contact-introduction {
+    background: var(--cream);
+    color: var(--dark);
+    text-align: center;
+    padding: 100px 8%;
+}
+
+.contact-introduction h2 {
+    max-width: 850px;
+    margin: 0 auto 22px;
+
+    font-family: var(--heading-font);
+    font-size: clamp(2.4rem, 4vw, 3.6rem);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.contact-introduction > p:last-child {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #625E56;
+    line-height: 1.9;
+}
+
+
+/* CONTACT SECTION */
+
+.contact-section {
+    background: var(--dark);
+    padding: 110px 8%;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 80px;
+    max-width: 1250px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+
+/* CONTACT INFORMATION */
+
+.contact-information {
+    padding-top: 15px;
+}
+
+.contact-information h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-weight: 500;
+    color: var(--cream);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.contact-description {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 45px;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 25px 0;
+    border-bottom: 1px solid rgba(184, 149, 88, 0.25);
+}
+
+.contact-icon {
+    color: var(--gold);
+    font-family: var(--heading-font);
+    font-size: 1.5rem;
+    min-width: 35px;
+}
+
+.contact-detail h3 {
+    color: var(--cream);
+    font-family: var(--heading-font);
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.contact-detail p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.contact-note {
+    margin-top: 40px;
+    padding-left: 20px;
+    border-left: 2px solid var(--gold);
+}
+
+.contact-note p {
+    color: var(--gold);
+    font-family: var(--heading-font);
+    font-size: 1.5rem;
+    font-style: italic;
+}
+
+
+/* CONTACT FORM CONTAINER */
+
+.contact-form-container {
+    background: #20211E;
+    padding: 50px;
+    border: 1px solid rgba(184, 149, 88, 0.25);
+}
+
+.contact-form-container h2 {
+    color: var(--cream);
+    font-family: var(--heading-font);
+    font-size: 2.8rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.form-introduction {
+    color: var(--muted);
+    margin-bottom: 35px;
+    line-height: 1.8;
+}
+
+
+/* FORM ROWS */
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    color: var(--cream);
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+
+/* INPUTS, SELECTS AND TEXTAREA */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 15px 16px;
+
+    background: #292A26;
+    color: var(--cream);
+
+    border: 1px solid rgba(184, 149, 88, 0.25);
+    border-radius: 0;
+
+    font-family: var(--body-font);
+    font-size: 0.9rem;
+
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #A7A197;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+
+/* INPUT FOCUS EFFECT */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--gold);
+}
+
+
+/* FORM BUTTON */
+
+.form-button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-family: var(--body-font);
+    margin-top: 5px;
+}
+
+.form-demo-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    line-height: 1.7;
+    text-align: center;
+    margin-top: 18px;
+}
+
+.form-message {
+    color: var(--gold);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+/* FINAL CONTACT INVITATION */
+
+.contact-cta {
+    background: var(--cream);
+    color: var(--dark);
+    text-align: center;
+    padding: 110px 8%;
+}
+
+.contact-cta h2 {
+    max-width: 800px;
+    margin: 0 auto 20px;
+
+    font-family: var(--heading-font);
+    font-size: clamp(2.5rem, 4vw, 3.7rem);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.contact-cta > p:not(.section-label) {
+    color: #625E56;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 1024px) {
+
+    .contact-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .contact-form-container {
+        padding: 35px;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .contact-hero {
+        min-height: 500px;
+        padding: 80px 6%;
+    }
+
+    .contact-introduction {
+        padding: 75px 6%;
+    }
+
+    .contact-section {
+        padding: 80px 6%;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .contact-form-container {
+        padding: 35px 25px;
+    }
+
+    .contact-cta {
+        padding: 80px 6%;
+    }
+
+}
+
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+    .contact-hero {
+        min-height: 450px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-form-container {
+        padding: 28px 18px;
+    }
+
+    .contact-form-container h2 {
+        font-size: 2.3rem;
+    }
+
+}
+
