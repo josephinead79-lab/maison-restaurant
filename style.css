@@ -915,7 +915,7 @@ p {
             rgba(23, 24, 22, 0.70),
             rgba(23, 24, 22, 0.30)
         ),
-        url("images/gallery-food-closeup.webp");
+        url("gallery-food-closeup.webp");
 
     background-size: cover;
     background-position: center;
@@ -1189,7 +1189,7 @@ p {
             rgba(23, 24, 22, 0.45),
             rgba(23, 24, 22, 0.82)
         ),
-        url("images/gallery-dining-room.webp");
+        url("gallery-dining-room.webp");
 
     background-size: cover;
     background-position: center;
@@ -1458,7 +1458,7 @@ p {
             rgba(23, 24, 22, 0.92),
             rgba(23, 24, 22, 0.35)
         ),
-        url("images/gallery-evening.webp");
+        url("gallery-evening.webp");
 
     background-size: cover;
     background-position: center;
